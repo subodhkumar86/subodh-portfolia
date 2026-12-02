@@ -375,6 +375,47 @@ export const ALL_PROJECTS: PortfolioProject[] = [
       "Automated AI voice/screening recruitment agent streamlining candidate shortlisting and interview scheduling.",
   },
   {
+    id: "call-force-ai-panel",
+    title: "Call Force AI Panel",
+    category: "SaaS & AI",
+    badge: "AI Operations Panel",
+    stack: ["Next.js", "React", "TypeScript", "Node.js", "REST APIs"],
+    liveUrl: "https://call-force-ai-panel.vercel.app",
+    githubUrl: "https://github.com/subodhkumar86/call-force-ai-panel",
+    description:
+      "Full-stack AI calling and operations panel featuring modular backend architecture, production-ready database seeding, and automated call/campaign workflow orchestration.",
+  },
+  {
+    id: "minioutreach",
+    title: "MiniOutreach",
+    category: "SaaS & AI",
+    badge: "Outreach Automation",
+    stack: ["Next.js", "React", "Nylas API", "Email Sequences"],
+    liveUrl: "https://gleeful-lollipop-1565a7.netlify.app/",
+    description:
+      "Nylas-powered bulk email outreach and sequence platform with automated reply detection and classification workflows.",
+  },
+  {
+    id: "optionlens",
+    title: "OptionLens",
+    category: "SaaS & AI",
+    badge: "FinTech Analytics",
+    stack: ["Next.js", "React", "Strategy Analyzer"],
+    liveUrl: "https://phenomenal-starlight-0e257a.netlify.app/",
+    description:
+      "Interactive options strategy builder and analyzer web application for structuring and evaluating options trading strategies.",
+  },
+  {
+    id: "zanadu-health",
+    title: "Zanadu Health",
+    category: "SaaS & AI",
+    badge: "B2B Wellness SaaS",
+    stack: ["Next.js", "React", "Bootstrap", "HealthTech SaaS"],
+    liveUrl: "https://zanaduhealth.com",
+    description:
+      "B2B corporate wellness and enterprise health platform featuring certified coach booking, live wellness sessions, and personalized employee health tracking.",
+  },
+  {
     id: "career-plateform",
     title: "Career & Demo Consultation Platform",
     category: "SaaS & AI",
