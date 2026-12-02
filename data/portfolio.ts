@@ -336,6 +336,7 @@ export const ALL_PROJECTS: PortfolioProject[] = [
     badge: "Luxury Fleet Platform",
     stack: ["Next.js", "React", "Node.js", "Admin CMS"],
     liveUrl: "https://luxorides.com",
+    githubUrl: "https://github.com/subodhkumar86/luxoride",
     extraLinks: [
       { label: "Weddings Portal", url: "https://weddings.luxorides.com" },
       { label: "Admin CMS", url: "https://admin.luxorides.com" },
@@ -359,6 +360,7 @@ export const ALL_PROJECTS: PortfolioProject[] = [
     category: "Microservices & DevOps",
     badge: "CI/CD Orchestrator",
     stack: ["React.js", "Node.js", "Express.js", "MongoDB", "Redis", "BullMQ", "Socket.IO", "AWS SSM/Lambda"],
+    liveUrl: "https://deploy-panel-rho.vercel.app",
     githubUrl: "https://github.com/subodhkumar86/deploy-panel",
     description:
       "Automated deployment dashboard powered by BullMQ and Redis queues, streaming real-time build logs via Socket.IO with AWS SSM/Lambda Docker automation.",
@@ -392,6 +394,7 @@ export const ALL_PROJECTS: PortfolioProject[] = [
     badge: "Outreach Automation",
     stack: ["Next.js", "React", "Nylas API", "Email Sequences"],
     liveUrl: "https://gleeful-lollipop-1565a7.netlify.app/",
+    githubUrl: "https://github.com/subodhkumar86/Mini-Bulk-Outreach-Platform-Nylas-Powered-",
     description:
       "Nylas-powered bulk email outreach and sequence platform with automated reply detection and classification workflows.",
   },
@@ -402,6 +405,7 @@ export const ALL_PROJECTS: PortfolioProject[] = [
     badge: "FinTech Analytics",
     stack: ["Next.js", "React", "Strategy Analyzer"],
     liveUrl: "https://phenomenal-starlight-0e257a.netlify.app/",
+    githubUrl: "https://github.com/subodhkumar86/OptionLens-App",
     description:
       "Interactive options strategy builder and analyzer web application for structuring and evaluating options trading strategies.",
   },
@@ -454,6 +458,7 @@ export const ALL_PROJECTS: PortfolioProject[] = [
     badge: "School ERP",
     stack: ["React.js", "Node.js", "REST APIs"],
     liveUrl: "https://eduerpschool.netlify.app",
+    githubUrl: "https://github.com/subodhkumar86/schoolErp",
     description:
       "School ERP portal for student admissions, fee records, class schedules, and administrative workflows.",
   },
@@ -464,6 +469,7 @@ export const ALL_PROJECTS: PortfolioProject[] = [
     badge: "E-Learning Portal",
     stack: ["React.js", "JavaScript"],
     liveUrl: "https://lms-subodh-p.netlify.app",
+    githubUrl: "https://github.com/subodhkumar86/lms",
     description:
       "Interactive e-learning portal for course delivery, student progress tracking, and structured module navigation.",
   },
@@ -485,6 +491,7 @@ export const ALL_PROJECTS: PortfolioProject[] = [
     badge: "Retail Storefront",
     stack: ["React.js", "JavaScript", "Responsive CSS"],
     liveUrl: "https://eccomerce-jwallery.netlify.app",
+    githubUrl: "https://github.com/subodhkumar86/eccomerce-jwallery",
     description:
       "Custom retail & jewellery storefront with collection filtering, product showcase, and mobile-first checkout UI.",
   },
@@ -495,6 +502,7 @@ export const ALL_PROJECTS: PortfolioProject[] = [
     badge: "ML Inference",
     stack: ["React", "ML Model Inference", "Vercel"],
     liveUrl: "https://plant-disease-detection-and-classification-hajq1pi3x.vercel.app",
+    githubUrl: "https://github.com/subodhkumar86/plant-disease-detection-and-classification",
     description:
       "Computer-vision web application for automated crop leaf disease detection and classification.",
   },
@@ -524,7 +532,38 @@ export const ALL_PROJECTS: PortfolioProject[] = [
     badge: 'Property Investment',
     stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
     liveUrl: 'https://investinpro-noida.vercel.app/',
+    githubUrl: 'https://github.com/subodhkumar86/Real-estate-',
     description: 'Property investment and real estate platform for Noida featuring property listings, investment analysis, and user booking system.',
+  },
+  {
+    id: 'swad-logistic',
+    title: 'SWAD Logistics Solutions',
+    category: 'Enterprise & Gov',
+    badge: 'Logistics & Supply Chain',
+    stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
+    liveUrl: 'https://swad-logistic.vercel.app',
+    githubUrl: 'https://github.com/subodhkumar86/Swad-logistic',
+    description: 'Integrated logistics and supply chain web platform covering procurement, transportation, warehousing, distribution, and marine freight services.',
+  },
+  {
+    id: 'starlight-hospital',
+    title: 'Starlight Hospital',
+    category: 'Enterprise & Gov',
+    badge: 'Healthcare Portal',
+    stack: ['Next.js', 'React', 'JavaScript', 'Responsive UI'],
+    liveUrl: 'https://starlight-hospital-ten.vercel.app',
+    githubUrl: 'https://github.com/subodhkumar86/starlight-hospital',
+    description: 'Healthcare and hospital web platform showcasing 24/7 medical consultations, paediatrics, surgery, diagnostics, and emergency care services.',
+  },
+  {
+    id: 'digital-heroes',
+    title: 'Digital Heroes',
+    category: 'E-Commerce & EdTech',
+    badge: 'Charity & Rewards Platform',
+    stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
+    liveUrl: 'https://digital-heros-blond.vercel.app',
+    githubUrl: 'https://github.com/subodhkumar86/digital-heros',
+    description: 'Interactive golf performance, charity impact, and monthly prize draw web platform.',
   },
 
 ];
