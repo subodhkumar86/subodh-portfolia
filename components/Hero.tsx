@@ -226,7 +226,8 @@ export default function Hero() {
                   <div><span className="text-pink-400">"experience"</span><span className="text-gray-400">:</span> <span className="text-sky-300">"2.5+ years production"</span><span className="text-gray-500">,</span></div>
                   <div><span className="text-pink-400">"core_stack"</span><span className="text-gray-400">:</span> <span className="text-gray-400">[</span></div>
                   <div className="pl-4 text-yellow-300">"Node.js"<span className="text-gray-500">,</span> "React.js"<span className="text-gray-500">,</span> "Next.js"<span className="text-gray-500">,</span></div>
-                  <div className="pl-4 text-yellow-300">"PHP/Laravel"<span className="text-gray-500">,</span> "PostgreSQL"<span className="text-gray-500">,</span> "Docker"</div>
+                  <div className="pl-4 text-yellow-300">"PHP/Laravel"<span className="text-gray-500">,</span> "PostgreSQL"<span className="text-gray-500">,</span> "MySQL"<span className="text-gray-500">,</span></div>
+                  <div className="pl-4 text-yellow-300">"MongoDB"<span className="text-gray-500">,</span> "Docker"</div>
                   <div><span className="text-gray-400">]</span><span className="text-gray-500">,</span></div>
                   <div><span className="text-pink-400">"notice_period"</span><span className="text-gray-400">:</span> <span className="text-emerald-300">"Immediate to 15 Days"</span><span className="text-gray-500">,</span></div>
                   <div><span className="text-pink-400">"location"</span><span className="text-gray-400">:</span> <span className="text-emerald-300">"Delhi NCR, India"</span></div>

@@ -79,6 +79,7 @@ export const CANDIDATE_INFO = {
     "PHP/Laravel",
     "PostgreSQL",
     "MySQL",
+    "MongoDB",
     "Redis",
     "Docker",
   ],
